@@ -2,7 +2,7 @@ Um dieses Add-on zu benutzen, soll das App "Zotero stand alone" auf dem Rechner 
 
 Installation dieses Add-on ins Zotero stand aone:
 
-1. Das Add-on herunterladen
+1. Das Add-on herunterladen (am Besten die "Relsease"-seite https://github.com/NbtKmy/ZoteroAddonForAOI/releases)
 1. Das App Zotero stand alone öffnen
 1. Im Menü vom Zotero stand alone "Tools" auswählen und dann "Add-ons" clicken
 1. Dann öffnet das Fenster "Add-ons manager"
